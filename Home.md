@@ -5,6 +5,7 @@ GitHub is an excellent place to upload (and store) any of your work and to allow
 * [GitHub Student Developer Pack](https://education.github.com/pack)
 * [GitHub Guides - Hello World](https://guides.github.com/activities/hello-world/)
 * [GitHub Guides - Git Handbook](https://guides.github.com/introduction/git-handbook/)
+* [GitHub Guides - Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 
 # Projects in ``Python``
 
