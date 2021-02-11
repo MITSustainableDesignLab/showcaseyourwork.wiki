@@ -1,0 +1,1 @@
+Here, we will assume that you have worked on some project and that all your files are contained in one folder. We will call this folder to `root` of your project.
