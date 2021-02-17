@@ -1,4 +1,4 @@
-GitHub is an excellent place to upload (and store) any of your work and to allow your colleagues (and the world if the repo is [set to public](https://docs.github.com/en/github/administering-a-repository/setting-repository-visibility)) to view the code behind your work, to run it themselves and to tryout methodologies that you have developed.
+GitHub is an excellent place to upload (and store) any of your work and to allow your colleagues (and the world if the repo is [set to public](https://docs.github.com/en/github/administering-a-repository/setting-repository-visibility)) to view the code behind your work, to run it themselves and to try out methodologies that you have developed.
 
 # Github Ressources
 
@@ -12,6 +12,7 @@ GitHub is an excellent place to upload (and store) any of your work and to allow
 ## IDEs
 
 Pycharm
+Visual Studio Code
 
 ## SDL Example
 
@@ -21,3 +22,9 @@ An example of a python project is the [`batteryopt`](https://github.com/MITSusta
 
 ## IDEs
 
+Visual Studio Code
+Visual Studio
+
+## SDL Example
+
+An example of a C# project is the [`Umi.WaterConsumption`](https://github.com/MITSustainableDesignLab/Umi.WaterConsumption) plugin for UMI. The project's main page displays the README.md file which contains some information about the project, installation instructions. In this case, the C# project needs to be built using Visual Studio.
