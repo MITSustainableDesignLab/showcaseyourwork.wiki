@@ -13,7 +13,9 @@ GitHub is an excellent place to upload (and store) any of your work and to allow
 
 Pycharm
 
+## SDL Example
 
+An example of a python project is the [`batteryopt`](https://github.com/MITSustainableDesignLab/batteryopt) project. The project's main page displays the README.md file with some information as what the project is, how to install and use it.
 
 # Projects in ``C#``
 
